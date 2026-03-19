@@ -3,4 +3,5 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-PIXELA_TOKEN = os.getenv("PIXELA_TOKEN")
+API_ID = os.getenv("API_ID")
+API_KEY = os.getenv("API_KEY")
