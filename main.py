@@ -10,7 +10,7 @@ headers = {
 }
 
 query_data = {
-    "query": "lifted weights 90 min",
+    "query": "'walked 3 miles', 'brisk walk 45 min'",
     "gender": "male"
 }
 
